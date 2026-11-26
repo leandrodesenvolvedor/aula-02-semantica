@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Camiseta Café com Código — Camisetas Estampa Livre</title>
+</head>
+<body>
+    <header>
+        <p><a href="#">Camisetas Estampa Livre</a></p>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Masculino</a></li>
+                <li><a href="#">Feminino</a></li>
+                <li><a href="#">Carrinho</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- O produto: conteúdo completo e independente -->
+        <article>
+            <h1>Camiseta Café com Código</h1>
+
+            <figure>
+                <img src="img/cafe-com-codigo.svg" width="320" height="300"
+                     alt="Camiseta preta com a estampa de uma xícara de café fumegando e o texto &lt;/café&gt; em bege">
+                <figcaption>Camiseta preta, estampa em silk bege.</figcaption>
+            </figure>
+
+            <!-- Agrupa preço e compra só para o layout (ficar ao lado da foto com CSS) -->
+            <div>
+                <p>Preço: <strong>R$ 79,90</strong></p>
+
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Tamanhos</legend>
+                        <label><input type="radio" name="tamanho" value="P" required> P</label>
+                        <label><input type="radio" name="tamanho" value="M"> M</label>
+                        <label><input type="radio" name="tamanho" value="G"> G</label>
+                        <label><input type="radio" name="tamanho" value="GG"> GG</label>
+                    </fieldset>
+                    <button type="submit">Adicionar ao carrinho</button>
+                </form>
+            </div>
+
+            <section aria-labelledby="titulo-descricao">
+                <h2 id="titulo-descricao">Descrição</h2>
+                <p>Para quem só começa a programar depois do primeiro café. A estampa é feita em
+                   silk com tinta à base d'água, que não racha nem desbota nas lavagens.</p>
+                <ul>
+                    <li>100% algodão penteado, fio 30.1</li>
+                    <li>Gola careca reforçada</li>
+                    <li>Lavar do avesso, em água fria</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="titulo-avaliacoes">
+                <h2 id="titulo-avaliacoes">Avaliações de clientes</h2>
+
+                <article>
+                    <h3>Juliana R.</h3>
+                    <p>Nota: 5 de 5 — <time datetime="2026-10-12">12/10/2026</time></p>
+                    <p>Tecido grosso e macio. Já lavei várias vezes e a estampa continua perfeita.</p>
+                </article>
+
+                <article>
+                    <h3>Marcos T.</h3>
+                    <p>Nota: 4 de 5 — <time datetime="2026-10-30">30/10/2026</time></p>
+                    <p>Gostei muito, mas veste um pouco justa. Recomendo pegar um tamanho acima.</p>
+                </article>
+
+                <article>
+                    <h3>Patrícia L.</h3>
+                    <p>Nota: 5 de 5 — <time datetime="2026-11-18">18/11/2026</time></p>
+                    <p>Comprei de presente para meu irmão, que é programador. Ele amou!</p>
+                </article>
+            </section>
+        </article>
+
+        <!-- Sugestões: relacionadas ao produto, mas fora do conteúdo principal -->
+        <aside aria-labelledby="titulo-sugestoes">
+            <h2 id="titulo-sugestoes">Você também pode gostar</h2>
+
+            <article>
+                <h3>Camiseta Montanhas ao Amanhecer</h3>
+                <img src="img/montanhas.svg" width="160" height="150"
+                     alt="Camiseta azul-clara com estampa de montanhas azuis e sol laranja">
+                <p>R$ 74,90</p>
+                <p><a href="#">Ver produto</a></p>
+            </article>
+
+            <article>
+                <h3>Camiseta Gato Astronauta</h3>
+                <img src="img/gato-astronauta.svg" width="160" height="150"
+                     alt="Camiseta amarelo-clara com estampa de um gatinho de orelhas laranja dentro de um capacete de astronauta">
+                <p>R$ 79,90</p>
+                <p><a href="#">Ver produto</a></p>
+            </article>
+
+            <article>
+                <h3>Camiseta Ipê Amarelo</h3>
+                <img src="img/ipe-amarelo.svg" width="160" height="150"
+                     alt="Camiseta branca com estampa de um ipê de copa amarela">
+                <p>R$ 69,90</p>
+                <p><a href="#">Ver produto</a></p>
+            </article>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Camisetas Estampa Livre — Pouso Alegre, MG — atendimento@estampalivre.com.br</p>
+    </footer>
+</body>
+</html>
